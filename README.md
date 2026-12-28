@@ -27,8 +27,7 @@ Aura, Semi-Aura, Co-Creation, Generative AI, Ontology of Art, Artwork, Walter Be
 ## Links
 
 - [Read on Zenodo](https://doi.org/10.5281/zenodo.21013071)
-- [View on Nebešt](https://namiraholdingcompany.com/brands-nebest-foundation-aura-semi-aura/)
-  
+- [View on Nebešt](https://namiraholdingcompany.com/brands/nebest-foundation/aura-semi-aura/)
 ---
 
 ## Research Statement
